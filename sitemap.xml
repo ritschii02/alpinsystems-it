@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://alpinsystems.it/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://alpinsystems.it/it/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://alpinsystems.it/handwerk.html</loc><lastmod>2026-12-04</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://alpinsystems.it/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://alpinsystems.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://alpinsystems.it/it/"/></url>
+  <url><loc>https://alpinsystems.it/it/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://alpinsystems.it/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://alpinsystems.it/it/"/></url>
+  <url><loc>https://alpinsystems.it/handwerk.html</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://alpinsystems.it/handwerk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://alpinsystems.it/it/artigiani.html"/></url>
+  <url><loc>https://alpinsystems.it/it/artigiani.html</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://alpinsystems.it/handwerk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://alpinsystems.it/it/artigiani.html"/></url>
 </urlset>
