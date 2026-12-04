@@ -26,6 +26,7 @@ a { color: inherit; }
 .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; font-size: .9rem; }
 .nav-links a { text-decoration: none; color: var(--soft); }
 .nav-links a:hover { color: var(--text); }
+.nav-links a.btn-gold, .nav-links a.btn-gold:hover { color: #000; }
 .lang { font-size: .82rem; color: var(--muted); text-decoration: none; border: 1px solid var(--line-strong); border-radius: 999px; padding: .25rem .7rem; }
 .lang:hover { color: var(--text); border-color: var(--text); }
 
@@ -139,3 +140,15 @@ footer a:hover { color: var(--text); }
   .promise { padding: 26px 22px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+/* Handy-Nachricht (Handwerk) */
+.phone { max-width: 380px; margin: 0 auto; border: 1px solid var(--line-strong); border-radius: 34px; padding: 18px 16px 22px; background: #0b0b0c; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+.phone-top { text-align: center; font-size: .82rem; font-weight: 600; color: var(--soft); padding: 4px 0 14px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.msg { background: #1c1c1e; border-radius: 18px 18px 18px 6px; padding: 14px 16px; font-size: .93rem; line-height: 1.45; }
+.msg + .msg { margin-top: 10px; }
+.msg p + p { margin-top: 4px; }
+.msg b { color: var(--text); }
+.msg p { color: var(--soft); }
+.msg .msg-time { font-size: .76rem; color: var(--gold); font-weight: 600; margin-bottom: 6px; }
+.msg-small { opacity: .85; }
+.demo .phone + .demo-note { text-align: center; }
